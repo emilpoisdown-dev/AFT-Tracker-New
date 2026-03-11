@@ -1,0 +1,37 @@
+{
+  "name": "ACFT T-Pushup Tracker",
+  "short_name": "ACFT Tracker",
+  "description": "7-Week T-Pushup Training Program for ACFT",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080a0d",
+  "theme_color": "#0a0c0f",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "fitness"],
+  "shortcuts": [
+    {
+      "name": "Today's Session",
+      "url": "/?view=today",
+      "description": "Jump to today's workout"
+    },
+    {
+      "name": "Log Reps",
+      "url": "/?view=log",
+      "description": "Log your reps quickly"
+    }
+  ]
+}
